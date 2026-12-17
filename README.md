@@ -158,3 +158,17 @@ La usan `UsuarioManagerImpl`, `MuseoManagerImpl` y `PartidaManagerImpl`. `Tienda
 - Lista de museos y detalle en Android (#49).
 - `TiendaManager` sobre el ORM, sin SQL fuera del ORM (#23, #39).
 - Despliegue en producción en dsa3 (#29): preparado en [`DESPLIEGUE.md`](DESPLIEGUE.md), sin probar en la máquina real.
+
+## Mínimo 2 (Marc, G3) - EJ2: Consulta
+
+**Implementado**
+- Backend: nueva ruta `POST /elgolpe/question` (`ConsultaService` y `ConsultaTO`). Es una ruta dummy, no guarda nada en la base de datos, solo escribe la consulta por consola y devuelve 201.
+- Android: nueva actividad `ConsultaActivity` con un formulario (tema y mensaje). Se abre con el botón "Fer una consulta" del menú principal y envía la consulta con Retrofit. La fecha y el usuario se ponen solos.
+
+**Funciona**
+- La ruta se ha probado con Swagger y desde la app, y la consulta sale por la consola del servidor.
+
+**Pendiente**
+- Guardar las consultas en la base de datos y poder responderlas.
+
+**Evidencias**: capturas en `docs/minimo2/`.

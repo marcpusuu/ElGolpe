@@ -4,6 +4,7 @@ import java.util.List;
 
 import edu.upc.dsa.elgolpe.models.CompraRequest;
 import edu.upc.dsa.elgolpe.models.CompraRespuesta;
+import edu.upc.dsa.elgolpe.models.Consulta;
 import edu.upc.dsa.elgolpe.models.DevolucionRequest;
 import edu.upc.dsa.elgolpe.models.DevolucionRespuesta;
 import edu.upc.dsa.elgolpe.models.EliminarCuentaRequest;
@@ -63,4 +64,9 @@ public interface ElGolpeApi {
      */
     @POST("usuarios/{id}/devoluciones")
     Call<DevolucionRespuesta> retornar(@Path("id") int usuarioId, @Body DevolucionRequest body);
+
+    // ---------- Minim 2 ----------
+
+    @POST("question")
+    Call<Void> enviarConsulta(@Body Consulta consulta);
 }

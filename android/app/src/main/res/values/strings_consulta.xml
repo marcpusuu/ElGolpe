@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Minim 2: consulta -->
+    <string name="main_anar_consulta">Fer una consulta</string>
+    <string name="consulta_titol">Fes una consulta</string>
+    <string name="camp_tema">Tema</string>
+    <string name="camp_missatge">Missatge</string>
+    <string name="consulta_boto">Enviar</string>
+</resources>
